@@ -1,6 +1,6 @@
 {
   "version": "1.5.0",
-  "exportedAt": "2026-08-25T13:35:24.692Z",
+  "exportedAt": "2026-10-04T21:23:32.446Z",
   "racks": [
     {
       "id": 1,
@@ -1161,21 +1161,6 @@
       "rack": 2026
     },
     {
-      "id": 195,
-      "addedAt": "2026-06-07T02:27:24.556Z",
-      "synced": false,
-      "name": "Fort Ross-Seaview Pinot Noir",
-      "producer": "Flowers",
-      "vintage": 2024,
-      "type": "red",
-      "varietal": "Pinot Noir",
-      "region": "Sonoma Coast",
-      "country": "United States",
-      "purchasePrice": 75,
-      "score": 2026,
-      "rack": 2026
-    },
-    {
       "id": 196,
       "addedAt": "2026-06-07T02:27:24.556Z",
       "synced": false,
@@ -1393,6 +1378,7 @@
       "addedAt": "2026-08-07T23:23:50.136Z"
     },
     {
+      "id": 211,
       "name": "Bianca di Morgante",
       "producer": "Morgante",
       "vintage": 2024,
@@ -1407,8 +1393,7 @@
       "row": 1,
       "col": 1,
       "synced": false,
-      "addedAt": "2026-08-25T13:34:49.802Z",
-      "id": 211
+      "addedAt": "2026-08-25T13:34:49.802Z"
     }
   ],
   "departed": [
@@ -1794,6 +1779,7 @@
       "addedAt": "2026-04-11"
     },
     {
+      "id": 28,
       "name": "Ribbon Ridge",
       "producer": "Soter Vineyards",
       "vintage": 2024,
@@ -1808,8 +1794,24 @@
       "score": null,
       "critic": "",
       "notes": "",
-      "addedAt": "2026-06-07T02:29:01.981Z",
-      "id": 28
+      "addedAt": "2026-06-07T02:29:01.981Z"
+    },
+    {
+      "name": "Fort Ross-Seaview Pinot Noir",
+      "producer": "Flowers",
+      "vintage": 2024,
+      "type": "red",
+      "varietal": "Pinot Noir",
+      "region": "Sonoma Coast",
+      "country": "United States",
+      "purchasePrice": 75,
+      "reason": "Consumed",
+      "departedAt": "2026-10-04",
+      "score": 2026,
+      "critic": "",
+      "notes": "Taken to Andy’s wine party",
+      "addedAt": "2026-06-07T02:27:24.556Z",
+      "id": 30
     }
   ]
 }

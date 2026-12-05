@@ -1,6 +1,6 @@
 {
   "version": "1.5.0",
-  "exportedAt": "2026-12-05T20:38:25.807Z",
+  "exportedAt": "2026-12-05T20:38:30.644Z",
   "racks": [
     {
       "id": 1,
@@ -1281,24 +1281,6 @@
       "col": null,
       "synced": false,
       "addedAt": "2026-08-07T23:17:52.168Z"
-    },
-    {
-      "id": 210,
-      "name": "Fiano Di Avellino",
-      "producer": "Tenuta Del Meriggio",
-      "vintage": 2024,
-      "type": "white",
-      "priceTier": "$",
-      "purchasePrice": 25,
-      "varietal": "Fiano Di Avellino",
-      "region": "Italy",
-      "country": "Italy",
-      "personal": null,
-      "rack": 1,
-      "row": 2,
-      "col": 3,
-      "synced": false,
-      "addedAt": "2026-08-07T23:23:50.136Z"
     }
   ],
   "departed": [
@@ -1806,6 +1788,24 @@
       "notes": "",
       "addedAt": "2026-08-07T23:16:44.207Z",
       "id": 35
+    },
+    {
+      "name": "Fiano Di Avellino",
+      "producer": "Tenuta Del Meriggio",
+      "vintage": 2024,
+      "type": "white",
+      "varietal": "Fiano Di Avellino",
+      "region": "Italy",
+      "country": "Italy",
+      "purchasePrice": 25,
+      "priceTier": "$",
+      "reason": "Consumed",
+      "departedAt": "2026-12-05",
+      "score": null,
+      "critic": "",
+      "notes": "",
+      "addedAt": "2026-08-07T23:23:50.136Z",
+      "id": 36
     }
   ]
 }

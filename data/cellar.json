@@ -1,6 +1,6 @@
 {
   "version": "1.5.0",
-  "exportedAt": "2026-12-05T20:48:31.929Z",
+  "exportedAt": "2026-12-05T20:50:42.271Z",
   "racks": [
     {
       "id": 1,
@@ -1389,6 +1389,60 @@
       "synced": false,
       "addedAt": "2026-12-05T20:48:31.867Z",
       "id": 217
+    },
+    {
+      "name": "Tarren",
+      "producer": "Soter",
+      "vintage": 2024,
+      "type": "red",
+      "priceTier": "$$",
+      "purchasePrice": 55,
+      "varietal": "Pinot Noir",
+      "region": "Oregon",
+      "country": "USA",
+      "personal": null,
+      "rack": null,
+      "row": null,
+      "col": null,
+      "synced": false,
+      "addedAt": "2026-12-05T20:50:42.233Z",
+      "id": 218
+    },
+    {
+      "name": "Tarren",
+      "producer": "Soter",
+      "vintage": 2024,
+      "type": "red",
+      "priceTier": "$$",
+      "purchasePrice": 55,
+      "varietal": "Pinot Noir",
+      "region": "Oregon",
+      "country": "USA",
+      "personal": null,
+      "rack": null,
+      "row": null,
+      "col": null,
+      "synced": false,
+      "addedAt": "2026-12-05T20:50:42.233Z",
+      "id": 219
+    },
+    {
+      "name": "Tarren",
+      "producer": "Soter",
+      "vintage": 2024,
+      "type": "red",
+      "priceTier": "$$",
+      "purchasePrice": 55,
+      "varietal": "Pinot Noir",
+      "region": "Oregon",
+      "country": "USA",
+      "personal": null,
+      "rack": null,
+      "row": null,
+      "col": null,
+      "synced": false,
+      "addedAt": "2026-12-05T20:50:42.233Z",
+      "id": 220
     }
   ],
   "departed": [

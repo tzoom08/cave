@@ -1,6 +1,6 @@
 {
   "version": "1.5.0",
-  "exportedAt": "2026-12-05T20:38:30.644Z",
+  "exportedAt": "2026-12-05T20:40:36.636Z",
   "racks": [
     {
       "id": 1,
@@ -1281,6 +1281,24 @@
       "col": null,
       "synced": false,
       "addedAt": "2026-08-07T23:17:52.168Z"
+    },
+    {
+      "name": "Happy Canyon Malvasia Bianca",
+      "producer": "Voon",
+      "vintage": 2025,
+      "type": "white",
+      "priceTier": "$",
+      "purchasePrice": 25,
+      "varietal": "Malvasia Bianca",
+      "region": "Santa Barbara",
+      "country": "USA",
+      "personal": null,
+      "rack": null,
+      "row": null,
+      "col": null,
+      "synced": false,
+      "addedAt": "2026-12-05T20:40:36.584Z",
+      "id": 212
     }
   ],
   "departed": [

@@ -1,6 +1,6 @@
 {
   "version": "1.5.0",
-  "exportedAt": "2026-12-05T20:40:36.636Z",
+  "exportedAt": "2026-12-05T20:41:35.648Z",
   "racks": [
     {
       "id": 1,
@@ -1299,6 +1299,24 @@
       "synced": false,
       "addedAt": "2026-12-05T20:40:36.584Z",
       "id": 212
+    },
+    {
+      "name": "Mariano Mukuzani",
+      "producer": "Marani",
+      "vintage": 2019,
+      "type": "red",
+      "priceTier": "$$",
+      "purchasePrice": null,
+      "varietal": null,
+      "region": "Georgia",
+      "country": "Georgia",
+      "personal": null,
+      "rack": null,
+      "row": null,
+      "col": null,
+      "synced": false,
+      "addedAt": "2026-12-05T20:41:35.598Z",
+      "id": 213
     }
   ],
   "departed": [

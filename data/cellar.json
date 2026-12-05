@@ -1,6 +1,6 @@
 {
   "version": "1.5.0",
-  "exportedAt": "2026-10-04T21:23:32.446Z",
+  "exportedAt": "2026-12-05T20:36:35.236Z",
   "racks": [
     {
       "id": 1,
@@ -1376,24 +1376,6 @@
       "col": 3,
       "synced": false,
       "addedAt": "2026-08-07T23:23:50.136Z"
-    },
-    {
-      "id": 211,
-      "name": "Bianca di Morgante",
-      "producer": "Morgante",
-      "vintage": 2024,
-      "type": "white",
-      "priceTier": "$",
-      "purchasePrice": 25,
-      "varietal": "Bianco",
-      "region": "Italy",
-      "country": "Italy",
-      "personal": null,
-      "rack": 1,
-      "row": 1,
-      "col": 1,
-      "synced": false,
-      "addedAt": "2026-08-25T13:34:49.802Z"
     }
   ],
   "departed": [
@@ -1797,6 +1779,7 @@
       "addedAt": "2026-06-07T02:29:01.981Z"
     },
     {
+      "id": 30,
       "name": "Fort Ross-Seaview Pinot Noir",
       "producer": "Flowers",
       "vintage": 2024,
@@ -1810,8 +1793,25 @@
       "score": 2026,
       "critic": "",
       "notes": "Taken to Andy’s wine party",
-      "addedAt": "2026-06-07T02:27:24.556Z",
-      "id": 30
+      "addedAt": "2026-06-07T02:27:24.556Z"
+    },
+    {
+      "name": "Bianca di Morgante",
+      "producer": "Morgante",
+      "vintage": 2024,
+      "type": "white",
+      "varietal": "Bianco",
+      "region": "Italy",
+      "country": "Italy",
+      "purchasePrice": 25,
+      "priceTier": "$",
+      "reason": "Consumed",
+      "departedAt": "2026-12-05",
+      "score": null,
+      "critic": "",
+      "notes": "",
+      "addedAt": "2026-08-25T13:34:49.802Z",
+      "id": 31
     }
   ]
 }

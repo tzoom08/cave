@@ -1,6 +1,6 @@
 {
   "version": "1.5.0",
-  "exportedAt": "2026-12-05T20:50:42.271Z",
+  "exportedAt": "2026-12-05T20:51:51.330Z",
   "racks": [
     {
       "id": 1,
@@ -1443,6 +1443,24 @@
       "synced": false,
       "addedAt": "2026-12-05T20:50:42.233Z",
       "id": 220
+    },
+    {
+      "name": "Mineral Springs Pinot Noir",
+      "producer": "Soter",
+      "vintage": 2024,
+      "type": "red",
+      "priceTier": null,
+      "purchasePrice": 55,
+      "varietal": "Pinot Noir",
+      "region": "Oregon",
+      "country": "USA",
+      "personal": null,
+      "rack": null,
+      "row": null,
+      "col": null,
+      "synced": false,
+      "addedAt": "2026-12-05T20:51:51.285Z",
+      "id": 221
     }
   ],
   "departed": [

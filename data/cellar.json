@@ -1,6 +1,6 @@
 {
   "version": "1.5.0",
-  "exportedAt": "2026-12-05T20:51:51.330Z",
+  "exportedAt": "2026-12-05T20:51:59.691Z",
   "racks": [
     {
       "id": 1,
@@ -1461,6 +1461,60 @@
       "synced": false,
       "addedAt": "2026-12-05T20:51:51.285Z",
       "id": 221
+    },
+    {
+      "name": "Mineral Springs Pinot Noir",
+      "producer": "Soter",
+      "vintage": 2024,
+      "type": "red",
+      "priceTier": null,
+      "purchasePrice": 55,
+      "varietal": "Pinot Noir",
+      "region": "Oregon",
+      "country": "USA",
+      "personal": null,
+      "rack": null,
+      "row": null,
+      "col": null,
+      "synced": false,
+      "addedAt": "2026-12-05T20:51:59.663Z",
+      "id": 222
+    },
+    {
+      "name": "Mineral Springs Pinot Noir",
+      "producer": "Soter",
+      "vintage": 2024,
+      "type": "red",
+      "priceTier": null,
+      "purchasePrice": 55,
+      "varietal": "Pinot Noir",
+      "region": "Oregon",
+      "country": "USA",
+      "personal": null,
+      "rack": null,
+      "row": null,
+      "col": null,
+      "synced": false,
+      "addedAt": "2026-12-05T20:51:59.665Z",
+      "id": 223
+    },
+    {
+      "name": "Mineral Springs Pinot Noir",
+      "producer": "Soter",
+      "vintage": 2024,
+      "type": "red",
+      "priceTier": null,
+      "purchasePrice": 55,
+      "varietal": "Pinot Noir",
+      "region": "Oregon",
+      "country": "USA",
+      "personal": null,
+      "rack": null,
+      "row": null,
+      "col": null,
+      "synced": false,
+      "addedAt": "2026-12-05T20:51:59.666Z",
+      "id": 224
     }
   ],
   "departed": [

@@ -1,6 +1,6 @@
 {
   "version": "1.5.0",
-  "exportedAt": "2026-12-05T20:36:46.701Z",
+  "exportedAt": "2026-12-05T20:37:23.298Z",
   "racks": [
     {
       "id": 1,
@@ -1318,24 +1318,6 @@
       "addedAt": "2026-08-07T23:17:52.168Z"
     },
     {
-      "id": 209,
-      "name": "Petit Chablis",
-      "producer": "Famille Ventoura",
-      "vintage": 2024,
-      "type": "white",
-      "priceTier": "$",
-      "purchasePrice": 25,
-      "varietal": "Petit Chablis",
-      "region": "France",
-      "country": "France",
-      "personal": null,
-      "rack": 1,
-      "row": 1,
-      "col": 3,
-      "synced": false,
-      "addedAt": "2026-08-07T23:19:22.124Z"
-    },
-    {
       "id": 210,
       "name": "Fiano Di Avellino",
       "producer": "Tenuta Del Meriggio",
@@ -1806,6 +1788,24 @@
       "notes": "",
       "addedAt": "2026-07-19T23:41:07.133Z",
       "id": 32
+    },
+    {
+      "name": "Petit Chablis",
+      "producer": "Famille Ventoura",
+      "vintage": 2024,
+      "type": "white",
+      "varietal": "Petit Chablis",
+      "region": "France",
+      "country": "France",
+      "purchasePrice": 25,
+      "priceTier": "$",
+      "reason": "Consumed",
+      "departedAt": "2026-12-05",
+      "score": null,
+      "critic": "",
+      "notes": "",
+      "addedAt": "2026-08-07T23:19:22.124Z",
+      "id": 33
     }
   ]
 }

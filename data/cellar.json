@@ -1,6 +1,6 @@
 {
   "version": "1.5.0",
-  "exportedAt": "2026-12-05T20:41:35.648Z",
+  "exportedAt": "2026-12-05T20:41:39.895Z",
   "racks": [
     {
       "id": 1,
@@ -1311,9 +1311,9 @@
       "region": "Georgia",
       "country": "Georgia",
       "personal": null,
-      "rack": null,
-      "row": null,
-      "col": null,
+      "rack": 1,
+      "row": 1,
+      "col": 4,
       "synced": false,
       "addedAt": "2026-12-05T20:41:35.598Z",
       "id": 213

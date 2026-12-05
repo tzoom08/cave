@@ -1,6 +1,6 @@
 {
   "version": "1.5.0",
-  "exportedAt": "2026-12-05T20:37:26.543Z",
+  "exportedAt": "2026-12-05T20:38:25.807Z",
   "racks": [
     {
       "id": 1,
@@ -1265,24 +1265,6 @@
       "col": null
     },
     {
-      "id": 207,
-      "name": "Happy Canyon Malvasia Bianca",
-      "producer": "Voon",
-      "vintage": 2025,
-      "type": "white",
-      "priceTier": "$",
-      "purchasePrice": 25,
-      "varietal": null,
-      "region": "Santa Barbara",
-      "country": "USA",
-      "personal": null,
-      "rack": 1,
-      "row": 2,
-      "col": 4,
-      "synced": false,
-      "addedAt": "2026-08-07T23:16:44.207Z"
-    },
-    {
       "id": 208,
       "name": "Langhe",
       "producer": "Damilano",
@@ -1806,6 +1788,24 @@
       "notes": "",
       "addedAt": "2026-04-11",
       "id": 34
+    },
+    {
+      "name": "Happy Canyon Malvasia Bianca",
+      "producer": "Voon",
+      "vintage": 2025,
+      "type": "white",
+      "varietal": null,
+      "region": "Santa Barbara",
+      "country": "USA",
+      "purchasePrice": 25,
+      "priceTier": "$",
+      "reason": "Consumed",
+      "departedAt": "2026-12-05",
+      "score": null,
+      "critic": "",
+      "notes": "",
+      "addedAt": "2026-08-07T23:16:44.207Z",
+      "id": 35
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "version": "1.5.0",
-  "exportedAt": "2026-12-05T20:47:41.946Z",
+  "exportedAt": "2026-12-05T20:48:31.929Z",
   "racks": [
     {
       "id": 1,
@@ -1371,6 +1371,24 @@
       "synced": false,
       "addedAt": "2026-12-05T20:47:41.912Z",
       "id": 216
+    },
+    {
+      "name": "Mineral Springs Blanc de Blanc",
+      "producer": "Soter",
+      "vintage": 2018,
+      "type": "sparkling",
+      "priceTier": "$$$$",
+      "purchasePrice": 150,
+      "varietal": "Blanc de Blanc",
+      "region": "Oregon",
+      "country": "USA",
+      "personal": null,
+      "rack": null,
+      "row": null,
+      "col": null,
+      "synced": false,
+      "addedAt": "2026-12-05T20:48:31.867Z",
+      "id": 217
     }
   ],
   "departed": [

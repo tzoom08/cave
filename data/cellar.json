@@ -1,6 +1,6 @@
 {
   "version": "1.5.0",
-  "exportedAt": "2026-12-05T21:10:43.044Z",
+  "exportedAt": "2026-12-05T21:10:57.044Z",
   "racks": [
     {
       "id": 1,
@@ -858,9 +858,9 @@
       "purchasePrice": 75,
       "quantity": 4,
       "priceTier": "$$$",
-      "rack": null,
-      "row": null,
-      "col": null
+      "rack": 1,
+      "row": 1,
+      "col": 2
     },
     {
       "id": 178,

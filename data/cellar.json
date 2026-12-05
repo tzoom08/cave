@@ -1,6 +1,6 @@
 {
   "version": "1.5.0",
-  "exportedAt": "2026-12-05T20:41:39.895Z",
+  "exportedAt": "2026-12-05T20:41:53.128Z",
   "racks": [
     {
       "id": 1,
@@ -1293,9 +1293,9 @@
       "region": "Santa Barbara",
       "country": "USA",
       "personal": null,
-      "rack": null,
-      "row": null,
-      "col": null,
+      "rack": 1,
+      "row": 2,
+      "col": 4,
       "synced": false,
       "addedAt": "2026-12-05T20:40:36.584Z",
       "id": 212

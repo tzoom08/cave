@@ -1,6 +1,6 @@
 {
   "version": "1.5.0",
-  "exportedAt": "2026-12-05T20:37:23.298Z",
+  "exportedAt": "2026-12-05T20:37:26.543Z",
   "racks": [
     {
       "id": 1,
@@ -236,23 +236,6 @@
       "rack": 2,
       "row": 5,
       "col": 2
-    },
-    {
-      "id": 136,
-      "addedAt": "2026-04-11",
-      "synced": false,
-      "name": "Tiberio",
-      "producer": "Trebbiano D’Abruzzo",
-      "vintage": 2023,
-      "type": "white",
-      "varietal": "White",
-      "region": "Italy",
-      "country": "Italy",
-      "quantity": 1,
-      "priceTier": "$",
-      "rack": 1,
-      "row": 1,
-      "col": 4
     },
     {
       "id": 138,
@@ -1806,6 +1789,23 @@
       "notes": "",
       "addedAt": "2026-08-07T23:19:22.124Z",
       "id": 33
+    },
+    {
+      "name": "Tiberio",
+      "producer": "Trebbiano D’Abruzzo",
+      "vintage": 2023,
+      "type": "white",
+      "varietal": "White",
+      "region": "Italy",
+      "country": "Italy",
+      "priceTier": "$",
+      "reason": "Consumed",
+      "departedAt": "2026-12-05",
+      "score": null,
+      "critic": "",
+      "notes": "",
+      "addedAt": "2026-04-11",
+      "id": 34
     }
   ]
 }

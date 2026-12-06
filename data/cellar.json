@@ -1,6 +1,6 @@
 {
   "version": "1.5.0",
-  "exportedAt": "2026-12-05T21:10:57.044Z",
+  "exportedAt": "2026-12-06T00:31:45.682Z",
   "racks": [
     {
       "id": 1,
@@ -1210,6 +1210,7 @@
       "addedAt": "2026-08-07T23:17:52.168Z"
     },
     {
+      "id": 212,
       "name": "Happy Canyon Malvasia Bianca",
       "producer": "Voon",
       "vintage": 2025,
@@ -1224,10 +1225,10 @@
       "row": 2,
       "col": 4,
       "synced": false,
-      "addedAt": "2026-12-05T20:40:36.584Z",
-      "id": 212
+      "addedAt": "2026-12-05T20:40:36.584Z"
     },
     {
+      "id": 213,
       "name": "Mariano Mukuzani",
       "producer": "Marani",
       "vintage": 2019,
@@ -1242,10 +1243,10 @@
       "row": 2,
       "col": 3,
       "synced": false,
-      "addedAt": "2026-12-05T20:41:35.598Z",
-      "id": 213
+      "addedAt": "2026-12-05T20:41:35.598Z"
     },
     {
+      "id": 214,
       "name": "Brut Rose",
       "producer": "Soter",
       "vintage": 2022,
@@ -1260,10 +1261,10 @@
       "row": null,
       "col": null,
       "synced": false,
-      "addedAt": "2026-12-05T20:47:41.912Z",
-      "id": 214
+      "addedAt": "2026-12-05T20:47:41.912Z"
     },
     {
+      "id": 215,
       "name": "Brut Rose",
       "producer": "Soter",
       "vintage": 2022,
@@ -1278,10 +1279,10 @@
       "row": null,
       "col": null,
       "synced": false,
-      "addedAt": "2026-12-05T20:47:41.912Z",
-      "id": 215
+      "addedAt": "2026-12-05T20:47:41.912Z"
     },
     {
+      "id": 216,
       "name": "Brut Rose",
       "producer": "Soter",
       "vintage": 2022,
@@ -1296,10 +1297,10 @@
       "row": null,
       "col": null,
       "synced": false,
-      "addedAt": "2026-12-05T20:47:41.912Z",
-      "id": 216
+      "addedAt": "2026-12-05T20:47:41.912Z"
     },
     {
+      "id": 217,
       "name": "Mineral Springs Blanc de Blanc",
       "producer": "Soter",
       "vintage": 2018,
@@ -1310,14 +1311,14 @@
       "region": "Oregon",
       "country": "USA",
       "personal": null,
-      "rack": null,
-      "row": null,
-      "col": null,
+      "rack": 1,
+      "row": 2,
+      "col": 2,
       "synced": false,
-      "addedAt": "2026-12-05T20:48:31.867Z",
-      "id": 217
+      "addedAt": "2026-12-05T20:48:31.867Z"
     },
     {
+      "id": 218,
       "name": "Tarren",
       "producer": "Soter",
       "vintage": 2024,
@@ -1332,10 +1333,10 @@
       "row": 6,
       "col": 3,
       "synced": false,
-      "addedAt": "2026-12-05T20:50:42.233Z",
-      "id": 218
+      "addedAt": "2026-12-05T20:50:42.233Z"
     },
     {
+      "id": 219,
       "name": "Tarren",
       "producer": "Soter",
       "vintage": 2024,
@@ -1350,10 +1351,10 @@
       "row": 5,
       "col": 3,
       "synced": false,
-      "addedAt": "2026-12-05T20:50:42.233Z",
-      "id": 219
+      "addedAt": "2026-12-05T20:50:42.233Z"
     },
     {
+      "id": 220,
       "name": "Tarren",
       "producer": "Soter",
       "vintage": 2024,
@@ -1368,10 +1369,10 @@
       "row": 4,
       "col": 3,
       "synced": false,
-      "addedAt": "2026-12-05T20:50:42.233Z",
-      "id": 220
+      "addedAt": "2026-12-05T20:50:42.233Z"
     },
     {
+      "id": 221,
       "name": "Mineral Springs Pinot Noir",
       "producer": "Soter",
       "vintage": 2024,
@@ -1386,10 +1387,10 @@
       "row": 1,
       "col": 1,
       "synced": false,
-      "addedAt": "2026-12-05T20:51:51.285Z",
-      "id": 221
+      "addedAt": "2026-12-05T20:51:51.285Z"
     },
     {
+      "id": 222,
       "name": "Mineral Springs Pinot Noir",
       "producer": "Soter",
       "vintage": 2024,
@@ -1404,10 +1405,10 @@
       "row": 1,
       "col": 3,
       "synced": false,
-      "addedAt": "2026-12-05T20:51:59.663Z",
-      "id": 222
+      "addedAt": "2026-12-05T20:51:59.663Z"
     },
     {
+      "id": 223,
       "name": "Mineral Springs Pinot Noir",
       "producer": "Soter",
       "vintage": 2024,
@@ -1422,10 +1423,10 @@
       "row": 1,
       "col": 4,
       "synced": false,
-      "addedAt": "2026-12-05T20:51:59.665Z",
-      "id": 223
+      "addedAt": "2026-12-05T20:51:59.665Z"
     },
     {
+      "id": 224,
       "name": "Mineral Springs Pinot Noir",
       "producer": "Soter",
       "vintage": 2024,
@@ -1440,8 +1441,7 @@
       "row": 6,
       "col": 2,
       "synced": false,
-      "addedAt": "2026-12-05T20:51:59.666Z",
-      "id": 224
+      "addedAt": "2026-12-05T20:51:59.666Z"
     }
   ],
   "departed": [
@@ -1862,6 +1862,7 @@
       "addedAt": "2026-06-07T02:27:24.556Z"
     },
     {
+      "id": 31,
       "name": "Bianca di Morgante",
       "producer": "Morgante",
       "vintage": 2024,
@@ -1876,10 +1877,10 @@
       "score": null,
       "critic": "",
       "notes": "",
-      "addedAt": "2026-08-25T13:34:49.802Z",
-      "id": 31
+      "addedAt": "2026-08-25T13:34:49.802Z"
     },
     {
+      "id": 32,
       "name": "Fort Ross-Seaview Pinot Noir",
       "producer": "Flowers",
       "vintage": 2024,
@@ -1894,10 +1895,10 @@
       "score": null,
       "critic": "",
       "notes": "",
-      "addedAt": "2026-07-19T23:41:07.133Z",
-      "id": 32
+      "addedAt": "2026-07-19T23:41:07.133Z"
     },
     {
+      "id": 33,
       "name": "Petit Chablis",
       "producer": "Famille Ventoura",
       "vintage": 2024,
@@ -1912,10 +1913,10 @@
       "score": null,
       "critic": "",
       "notes": "",
-      "addedAt": "2026-08-07T23:19:22.124Z",
-      "id": 33
+      "addedAt": "2026-08-07T23:19:22.124Z"
     },
     {
+      "id": 34,
       "name": "Tiberio",
       "producer": "Trebbiano D’Abruzzo",
       "vintage": 2023,
@@ -1929,10 +1930,10 @@
       "score": null,
       "critic": "",
       "notes": "",
-      "addedAt": "2026-04-11",
-      "id": 34
+      "addedAt": "2026-04-11"
     },
     {
+      "id": 35,
       "name": "Happy Canyon Malvasia Bianca",
       "producer": "Voon",
       "vintage": 2025,
@@ -1947,10 +1948,10 @@
       "score": null,
       "critic": "",
       "notes": "",
-      "addedAt": "2026-08-07T23:16:44.207Z",
-      "id": 35
+      "addedAt": "2026-08-07T23:16:44.207Z"
     },
     {
+      "id": 36,
       "name": "Fiano Di Avellino",
       "producer": "Tenuta Del Meriggio",
       "vintage": 2024,
@@ -1965,10 +1966,10 @@
       "score": null,
       "critic": "",
       "notes": "",
-      "addedAt": "2026-08-07T23:23:50.136Z",
-      "id": 36
+      "addedAt": "2026-08-07T23:23:50.136Z"
     },
     {
+      "id": 37,
       "name": "Savannah Ridge",
       "producer": "Soter Vineyards",
       "vintage": 2024,
@@ -1983,10 +1984,10 @@
       "score": null,
       "critic": "",
       "notes": "",
-      "addedAt": "2026-06-07T02:28:52.230Z",
-      "id": 37
+      "addedAt": "2026-06-07T02:28:52.230Z"
     },
     {
+      "id": 38,
       "name": "Savannah Ridge",
       "producer": "Soter Vineyards",
       "vintage": 2024,
@@ -2001,10 +2002,10 @@
       "score": null,
       "critic": "",
       "notes": "",
-      "addedAt": "2026-06-07T02:28:52.228Z",
-      "id": 38
+      "addedAt": "2026-06-07T02:28:52.228Z"
     },
     {
+      "id": 39,
       "name": "Westerly Reserve",
       "producer": "Fletcher’s",
       "vintage": 2019,
@@ -2018,10 +2019,10 @@
       "score": null,
       "critic": "",
       "notes": "",
-      "addedAt": "2026-04-11",
-      "id": 39
+      "addedAt": "2026-04-11"
     },
     {
+      "id": 40,
       "name": "Fifty Tons",
       "producer": "Medlock Ames",
       "vintage": 2020,
@@ -2035,8 +2036,7 @@
       "score": null,
       "critic": "",
       "notes": "",
-      "addedAt": "2026-04-12T21:46:02.692Z",
-      "id": 40
+      "addedAt": "2026-04-12T21:46:02.692Z"
     }
   ]
 }
